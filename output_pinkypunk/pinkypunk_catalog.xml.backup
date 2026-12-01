@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-28 02:59">
+<yml_catalog date="2026-11-30 02:17">
   <shop>
     <name>Секспедиция</name>
     <company>Секспедиция</company>
@@ -758,7 +758,7 @@
         <property name="Ширина упаковки">90 мм</property>
         <property name="Высота упаковки">80 мм</property>
       </offer>
-      <offer id="474613283" available="true">
+      <offer id="474613283" available="false">
         <name>Мальчик с пальчик L</name>
         <vendor>Секспедиция</vendor>
         <vendorCode>474613283</vendorCode>
@@ -766,7 +766,6 @@
         <currencyId>RUB</currencyId>
         <categoryId>2</categoryId>
         <picture>https://raw.githubusercontent.com/rmzparazit/pink/main/images/474613283.png</picture>
-        <collectionId>474613283</collectionId>
         <url>https://pinkypunk.ru/catalog/falloimitators/malchik-s-palchik-l</url>
         <sales_notes>Официальный сайт Секспедиция.</sales_notes>
         <custom_label_0>Фаллоимитаторы</custom_label_0>
@@ -1839,11 +1838,6 @@
         <name>Мальчик с пальчик M</name>
         <url>https://pinkypunk.ru/catalog/falloimitators/malchik-s-palchik-m</url>
         <picture>https://raw.githubusercontent.com/rmzparazit/pink/main/images/474613282.png</picture>
-      </collection>
-      <collection id="474613283">
-        <name>Мальчик с пальчик L</name>
-        <url>https://pinkypunk.ru/catalog/falloimitators/malchik-s-palchik-l</url>
-        <picture>https://raw.githubusercontent.com/rmzparazit/pink/main/images/474613283.png</picture>
       </collection>
       <collection id="491483858">
         <name>Реалистичная попка "Люси Мью"</name>
