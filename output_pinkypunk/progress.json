@@ -1109,7 +1109,7 @@
             "price": "3190",
             "image": "https://sexpedition.ru/bluriki-production-20261011/closed/7a7e7b6cfa8ca85ee81173de5e68abe3.webp",
             "description": "",
-            "available": true,
+            "available": false,
             "properties": [
                 {
                     "name": "Категория",
