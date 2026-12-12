@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-10 09:05">
+<yml_catalog date="2026-12-11 10:41">
   <shop>
     <name>Секспедиция</name>
     <company>Секспедиция</company>
@@ -571,7 +571,7 @@
         <property name="Ширина упаковки">100 мм</property>
         <property name="Высота упаковки">100 мм</property>
       </offer>
-      <offer id="491482619" available="true">
+      <offer id="491482619" available="false">
         <name>Фаллоимитатор с лобком "Средний Трофейный"</name>
         <vendor>Секспедиция</vendor>
         <vendorCode>491482619</vendorCode>
@@ -579,7 +579,6 @@
         <currencyId>RUB</currencyId>
         <categoryId>2</categoryId>
         <picture>https://raw.githubusercontent.com/rmzparazit/pink/main/images/491482619.png</picture>
-        <collectionId>491482619</collectionId>
         <url>https://pinkypunk.ru/catalog/falloimitators/sredniy-trofeyniy</url>
         <sales_notes>Официальный сайт Секспедиция.</sales_notes>
         <custom_label_0>Фаллоимитаторы</custom_label_0>
@@ -1805,11 +1804,6 @@
         <name>Фаллоимитатор член темнокожий "Чумба"</name>
         <url>https://pinkypunk.ru/catalog/falloimitators/chumba-23-5-8</url>
         <picture>https://raw.githubusercontent.com/rmzparazit/pink/main/images/482197593.png</picture>
-      </collection>
-      <collection id="491482619">
-        <name>Фаллоимитатор с лобком "Средний Трофейный"</name>
-        <url>https://pinkypunk.ru/catalog/falloimitators/sredniy-trofeyniy</url>
-        <picture>https://raw.githubusercontent.com/rmzparazit/pink/main/images/491482619.png</picture>
       </collection>
       <collection id="491485008">
         <name>Фаллоимитатор рельефный "Веном" / Размер S</name>
