@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-11 10:41">
+<yml_catalog date="2026-12-12 10:48">
   <shop>
     <name>Секспедиция</name>
     <company>Секспедиция</company>
@@ -515,7 +515,7 @@
         <property name="Ширина упаковки">100 мм</property>
         <property name="Высота упаковки">100 мм</property>
       </offer>
-      <offer id="441061506" available="true">
+      <offer id="441061506" available="false">
         <name>Ультра-реалистичный мастурбатор "Тяночка"</name>
         <vendor>Секспедиция</vendor>
         <vendorCode>441061506</vendorCode>
@@ -523,7 +523,6 @@
         <currencyId>RUB</currencyId>
         <categoryId>3</categoryId>
         <picture>https://raw.githubusercontent.com/rmzparazit/pink/main/images/441061506.png</picture>
-        <collectionId>441061506</collectionId>
         <url>https://pinkypunk.ru/catalog/masturbatori/tyanochka</url>
         <sales_notes>Официальный сайт Секспедиция.</sales_notes>
         <custom_label_0>Мастурбаторы</custom_label_0>
@@ -1794,11 +1793,6 @@
         <name>Ультра-реалистичный мастурбатор "Милфуша"</name>
         <url>https://pinkypunk.ru/catalog/masturbatori/milfusha</url>
         <picture>https://raw.githubusercontent.com/rmzparazit/pink/main/images/441061507.png</picture>
-      </collection>
-      <collection id="441061506">
-        <name>Ультра-реалистичный мастурбатор "Тяночка"</name>
-        <url>https://pinkypunk.ru/catalog/masturbatori/tyanochka</url>
-        <picture>https://raw.githubusercontent.com/rmzparazit/pink/main/images/441061506.png</picture>
       </collection>
       <collection id="482197593">
         <name>Фаллоимитатор член темнокожий "Чумба"</name>
