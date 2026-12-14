@@ -995,7 +995,7 @@
             "price": "3490",
             "image": "https://sexpedition.ru/bluriki-production-20261011/closed/001b1aeb101ef19d02b0d08a660c4c9e.webp",
             "description": "",
-            "available": false,
+            "available": true,
             "properties": [
                 {
                     "name": "Категория",
@@ -1223,7 +1223,7 @@
             "price": "3890",
             "image": "https://sexpedition.ru/bluriki-production-20261011/closed/c2cd6893373362fd81942064610d2e76.webp",
             "description": "",
-            "available": false,
+            "available": true,
             "properties": [
                 {
                     "name": "Категория",
@@ -1337,7 +1337,7 @@
             "price": "2390",
             "image": "https://static.tildacdn.com/stor3938-6334-4262-b836-313333343430/770f86e8b492290df78353b4f87a448a.jpg",
             "description": "",
-            "available": false,
+            "available": true,
             "properties": [
                 {
                     "name": "Категория",
